@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ideate/line/sale" clip-path="url(#clip0_0_31)">
+<circle id="Ellipse 11" cx="12" cy="12" r="9.25" stroke-width="1.5" stroke="#052E1E"/>
+<g id="Group 66">
+<mask id="stroke0_0_31" fill="white">
+<path d="M11.3359 9.58664C11.3359 10.739 10.3653 11.6733 9.16794 11.6733C7.97062 11.6733 7 10.739 7 9.58664C7 8.43423 7.97062 7.50002 9.16794 7.50002C10.3653 7.50002 11.3359 8.43423 11.3359 9.58664Z"/>
+</mask>
+<ellipse id="Ellipse 12" cx="9.16794" cy="9.58664" rx="2.16794" ry="2.08662" stroke-width="3" stroke="#052E1E" mask="url(#stroke0_0_31)"/>
+<mask id="stroke1_0_31" fill="white">
+<path d="M17 14.4133C17 15.5657 16.0294 16.5 14.8321 16.5C13.6347 16.5 12.6641 15.5657 12.6641 14.4133C12.6641 13.2609 13.6347 12.3267 14.8321 12.3267C16.0294 12.3267 17 13.2609 17 14.4133Z"/>
+</mask>
+<ellipse id="Ellipse 13" cx="14.8321" cy="14.4133" rx="2.16794" ry="2.08662" stroke-width="3" stroke="#052E1E" mask="url(#stroke1_0_31)"/>
+<path id="Vector 101" d="M16.0679 8.28051C16.3277 7.95914 16.2766 7.48692 15.9538 7.22578C15.631 6.96464 15.1588 7.01347 14.899 7.33483L15.4835 7.80767L16.0679 8.28051ZM8.12139 15.7194C7.86161 16.0407 7.91269 16.513 8.23547 16.7741C8.55826 17.0352 9.03052 16.9864 9.2903 16.665L8.70584 16.1922L8.12139 15.7194ZM15.4835 7.80767L14.899 7.33483L8.12139 15.7194L8.70584 16.1922L9.2903 16.665L16.0679 8.28051L15.4835 7.80767Z" fill="#052E1E"/>
+</g>
+<g id="24*24" opacity="0">
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_31">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
